@@ -1,0 +1,84 @@
+/* Box-sizing: lebar elemen sudah termasuk padding dan border */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font: 16px Arial, sans-serif;
+  background: #fff6ea;
+  color: #3a2a1a;
+  margin: 0;
+}
+
+header {
+  background: #b25a00;
+  color: #fff;
+  padding: 22px 8%;
+}
+
+main {
+  max-width: 1000px;
+  margin: 28px auto;   /* margin: ruang di LUAR elemen */
+  padding: 0 18px;     /* padding: ruang di DALAM elemen */
+}
+
+/* FLEXBOX: anak-anaknya (panel dan sidebar) tersusun menyamping */
+.layout {
+  display: flex;
+  gap: 18px;
+  align-items: stretch;
+}
+
+/* BOX MODEL: border + padding + margin + border-radius */
+.panel {
+  background: white;
+  border: 2px solid #e6c79c;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  flex: 1;             /* panel utama mengisi sisa ruang */
+}
+
+.sidebar {
+  flex: 0 0 230px;     /* lebar sidebar tetap 230px */
+}
+
+/* DISPLAY inline-block: sejajar seperti teks, tapi bisa diberi padding */
+.tag {
+  display: inline-block;
+  background: #ffe3bd;
+  border-radius: 999px;
+  padding: 7px 14px;
+}
+
+/* POSITION: induk diberi relative supaya badge absolute berpatokan padanya */
+.relative {
+  position: relative;
+  padding-top: 36px;
+}
+
+.badge {
+  position: absolute;  /* diposisikan terhadap induk relative */
+  right: 14px;
+  top: 12px;
+  background: #8fd3c2;
+  color: #0d3b30;
+  padding: 4px 9px;
+  border-radius: 7px;
+}
+
+footer {
+  padding: 24px;
+  text-align: center;
+  color: #7a6650;
+}
+
+/* Layar kecil (HP): susunan menyamping diganti menumpuk */
+@media (max-width: 680px) {
+  .layout {
+    display: block;
+  }
+  .sidebar {
+    width: auto;
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Box dan Layout - Klub Fotografi Senja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Latihan CSS Box Model dan Layout</h1>
+  </header>
+
+  <main>
+    <!-- Label kecil dengan display: inline-block -->
+    <p class="tag">Display: inline-block</p>
+
+    <!-- .layout memakai display: flex, jadi dua kolom berdampingan -->
+    <div class="layout">
+
+      <!-- .relative = induk acuan untuk badge yang position: absolute -->
+      <section class="panel relative">
+        <span class="badge">Position: absolute</span>
+        <h2>Galeri Utama</h2>
+        <p>Kartu ini memakai border, padding, margin, dan border-radius.</p>
+        <p>Dua kolom dibentuk memakai <strong>display: flex</strong>.</p>
+      </section>
+
+      <aside class="panel sidebar">
+        <h2>Tips Memotret</h2>
+        <p>Lebar sidebar ditetapkan 230px, sementara area utama menyesuaikan sisa ruang.</p>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>Ubah nilai margin, padding, border, dan display untuk mengamati perbedaannya.</footer>
+
+</body>
+</html>
